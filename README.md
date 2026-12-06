@@ -180,7 +180,7 @@ The layout adjusts for screens **600px wide or smaller**:
 | **Asma Abdullah** | 26F-0026 |
 | **Ayesha Noor** | 26F-0054 |
 
-ICT Project, *Your Class / School Name*
+ICT Project, 
 
 ---
 
