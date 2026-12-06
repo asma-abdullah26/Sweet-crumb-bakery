@@ -26,7 +26,7 @@ A warm, responsive, multi-page bakery website built with **HTML5** and **CSS3**.
 - [Getting Started](#-getting-started)
 - [Responsive Design](#-responsive-design)
 - [Future Improvements](#-future-improvements)
-- [Author](#-author)
+- [Team](#-team)
 
 ---
 
@@ -173,12 +173,14 @@ The layout adjusts for screens **600px wide or smaller**:
 
 ---
 
-## 👩‍💻 Author
+## 👩‍💻 Team
 
-**Your Name**
+| Name | Roll No. |
+|------|----------|
+| **Asma Abdullah** | 26F-0026 |
+| **Ayesha Noor** | 26F-0054 |
+
 ICT Project, *Your Class / School Name*
-
-- GitHub: [@your-username](https://github.com/your-username)
 
 ---
 
